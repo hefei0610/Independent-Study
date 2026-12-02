@@ -1,0 +1,8 @@
+bcar:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: "{{ env_var('BCAR_DUCKDB_PATH', 'data/bcar.duckdb') }}"
+      schema: analytics
+      threads: 1

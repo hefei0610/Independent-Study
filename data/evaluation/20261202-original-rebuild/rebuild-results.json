@@ -1,0 +1,139 @@
+{
+  "input": "C:\\Users\\hefei\\Desktop\\Florence Wang\\Mcgill\\indep study\\data\\raw\\bcar_api_selected_20261123T050240Z.jsonl",
+  "input_sha256": "abe28770eef629e0f404cebd1e3a7a3ddc53196b1047255671000a4d7b565112",
+  "scope": "original",
+  "snapshot_id": "59b08d82774e6b72556c4a82131ce22d333d4683f818ae69b28dc2a0d0be2f1f",
+  "builds": [
+    {
+      "build": 1,
+      "database": "C:\\Users\\hefei\\Desktop\\Florence Wang\\Mcgill\\indep study\\data\\evaluation\\20261202-original-rebuild\\build-1\\bcar.duckdb",
+      "snapshot_count": 1,
+      "raw_observation_count": 90,
+      "dbt_tests_passed": 93,
+      "modeled_observations": 90,
+      "coverage": {
+        "present_numeric": 90
+      },
+      "sorted_final_observations_sha256": "db878b24334c1e662c0d2801cc60ce7e9e8430d7fe73cb130cbce50b373945db",
+      "source_model_api_matches": 90,
+      "commands": [
+        {
+          "command": [
+            "C:\\Users\\hefei\\Desktop\\Florence Wang\\Mcgill\\indep study\\.venv\\Scripts\\python.exe",
+            "C:\\Users\\hefei\\Desktop\\Florence Wang\\Mcgill\\indep study\\scripts\\ingest_bcar.py",
+            "--db",
+            "C:\\Users\\hefei\\Desktop\\Florence Wang\\Mcgill\\indep study\\data\\evaluation\\20261202-original-rebuild\\build-1\\bcar.duckdb",
+            "--manifest-dir",
+            "C:\\Users\\hefei\\Desktop\\Florence Wang\\Mcgill\\indep study\\data\\evaluation\\20261202-original-rebuild\\build-1\\manifests",
+            "--scope",
+            "original",
+            "replay",
+            "C:\\Users\\hefei\\Desktop\\Florence Wang\\Mcgill\\indep study\\data\\raw\\bcar_api_selected_20261123T050240Z.jsonl"
+          ],
+          "exit_code": 0,
+          "log": "C:\\Users\\hefei\\Desktop\\Florence Wang\\Mcgill\\indep study\\data\\evaluation\\20261202-original-rebuild\\build-1\\ingest-first.log"
+        },
+        {
+          "command": [
+            "C:\\Users\\hefei\\Desktop\\Florence Wang\\Mcgill\\indep study\\.venv\\Scripts\\python.exe",
+            "C:\\Users\\hefei\\Desktop\\Florence Wang\\Mcgill\\indep study\\scripts\\ingest_bcar.py",
+            "--db",
+            "C:\\Users\\hefei\\Desktop\\Florence Wang\\Mcgill\\indep study\\data\\evaluation\\20261202-original-rebuild\\build-1\\bcar.duckdb",
+            "--manifest-dir",
+            "C:\\Users\\hefei\\Desktop\\Florence Wang\\Mcgill\\indep study\\data\\evaluation\\20261202-original-rebuild\\build-1\\manifests",
+            "--scope",
+            "original",
+            "replay",
+            "C:\\Users\\hefei\\Desktop\\Florence Wang\\Mcgill\\indep study\\data\\raw\\bcar_api_selected_20261123T050240Z.jsonl"
+          ],
+          "exit_code": 0,
+          "log": "C:\\Users\\hefei\\Desktop\\Florence Wang\\Mcgill\\indep study\\data\\evaluation\\20261202-original-rebuild\\build-1\\ingest-second.log"
+        },
+        {
+          "command": [
+            "C:\\Users\\hefei\\Desktop\\Florence Wang\\Mcgill\\indep study\\.venv\\Scripts\\dbt.exe",
+            "build",
+            "--profiles-dir",
+            "C:\\Users\\hefei\\Desktop\\Florence Wang\\Mcgill\\indep study",
+            "--project-dir",
+            "C:\\Users\\hefei\\Desktop\\Florence Wang\\Mcgill\\indep study",
+            "--target-path",
+            "C:\\Users\\hefei\\Desktop\\Florence Wang\\Mcgill\\indep study\\data\\evaluation\\20261202-original-rebuild\\build-1\\target",
+            "--log-path",
+            "C:\\Users\\hefei\\Desktop\\Florence Wang\\Mcgill\\indep study\\data\\evaluation\\20261202-original-rebuild\\build-1\\logs",
+            "--vars",
+            "{audit_snapshot_id: 59b08d82774e6b72556c4a82131ce22d333d4683f818ae69b28dc2a0d0be2f1f, selection_scope: original}"
+          ],
+          "exit_code": 0,
+          "log": "C:\\Users\\hefei\\Desktop\\Florence Wang\\Mcgill\\indep study\\data\\evaluation\\20261202-original-rebuild\\build-1\\dbt-build.log"
+        }
+      ]
+    },
+    {
+      "build": 2,
+      "database": "C:\\Users\\hefei\\Desktop\\Florence Wang\\Mcgill\\indep study\\data\\evaluation\\20261202-original-rebuild\\build-2\\bcar.duckdb",
+      "snapshot_count": 1,
+      "raw_observation_count": 90,
+      "dbt_tests_passed": 93,
+      "modeled_observations": 90,
+      "coverage": {
+        "present_numeric": 90
+      },
+      "sorted_final_observations_sha256": "db878b24334c1e662c0d2801cc60ce7e9e8430d7fe73cb130cbce50b373945db",
+      "source_model_api_matches": 90,
+      "commands": [
+        {
+          "command": [
+            "C:\\Users\\hefei\\Desktop\\Florence Wang\\Mcgill\\indep study\\.venv\\Scripts\\python.exe",
+            "C:\\Users\\hefei\\Desktop\\Florence Wang\\Mcgill\\indep study\\scripts\\ingest_bcar.py",
+            "--db",
+            "C:\\Users\\hefei\\Desktop\\Florence Wang\\Mcgill\\indep study\\data\\evaluation\\20261202-original-rebuild\\build-2\\bcar.duckdb",
+            "--manifest-dir",
+            "C:\\Users\\hefei\\Desktop\\Florence Wang\\Mcgill\\indep study\\data\\evaluation\\20261202-original-rebuild\\build-2\\manifests",
+            "--scope",
+            "original",
+            "replay",
+            "C:\\Users\\hefei\\Desktop\\Florence Wang\\Mcgill\\indep study\\data\\raw\\bcar_api_selected_20261123T050240Z.jsonl"
+          ],
+          "exit_code": 0,
+          "log": "C:\\Users\\hefei\\Desktop\\Florence Wang\\Mcgill\\indep study\\data\\evaluation\\20261202-original-rebuild\\build-2\\ingest-first.log"
+        },
+        {
+          "command": [
+            "C:\\Users\\hefei\\Desktop\\Florence Wang\\Mcgill\\indep study\\.venv\\Scripts\\python.exe",
+            "C:\\Users\\hefei\\Desktop\\Florence Wang\\Mcgill\\indep study\\scripts\\ingest_bcar.py",
+            "--db",
+            "C:\\Users\\hefei\\Desktop\\Florence Wang\\Mcgill\\indep study\\data\\evaluation\\20261202-original-rebuild\\build-2\\bcar.duckdb",
+            "--manifest-dir",
+            "C:\\Users\\hefei\\Desktop\\Florence Wang\\Mcgill\\indep study\\data\\evaluation\\20261202-original-rebuild\\build-2\\manifests",
+            "--scope",
+            "original",
+            "replay",
+            "C:\\Users\\hefei\\Desktop\\Florence Wang\\Mcgill\\indep study\\data\\raw\\bcar_api_selected_20261123T050240Z.jsonl"
+          ],
+          "exit_code": 0,
+          "log": "C:\\Users\\hefei\\Desktop\\Florence Wang\\Mcgill\\indep study\\data\\evaluation\\20261202-original-rebuild\\build-2\\ingest-second.log"
+        },
+        {
+          "command": [
+            "C:\\Users\\hefei\\Desktop\\Florence Wang\\Mcgill\\indep study\\.venv\\Scripts\\dbt.exe",
+            "build",
+            "--profiles-dir",
+            "C:\\Users\\hefei\\Desktop\\Florence Wang\\Mcgill\\indep study",
+            "--project-dir",
+            "C:\\Users\\hefei\\Desktop\\Florence Wang\\Mcgill\\indep study",
+            "--target-path",
+            "C:\\Users\\hefei\\Desktop\\Florence Wang\\Mcgill\\indep study\\data\\evaluation\\20261202-original-rebuild\\build-2\\target",
+            "--log-path",
+            "C:\\Users\\hefei\\Desktop\\Florence Wang\\Mcgill\\indep study\\data\\evaluation\\20261202-original-rebuild\\build-2\\logs",
+            "--vars",
+            "{audit_snapshot_id: 59b08d82774e6b72556c4a82131ce22d333d4683f818ae69b28dc2a0d0be2f1f, selection_scope: original}"
+          ],
+          "exit_code": 0,
+          "log": "C:\\Users\\hefei\\Desktop\\Florence Wang\\Mcgill\\indep study\\data\\evaluation\\20261202-original-rebuild\\build-2\\dbt-build.log"
+        }
+      ]
+    }
+  ],
+  "identical_final_hashes": true
+}

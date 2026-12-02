@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#e9eff2">
+  <title>Canadian Bank Capital | BCAR</title>
+  <link rel="stylesheet" href="/static/styles.css?v=5">
+  <script src="/static/app.js?v=5" defer></script>
+</head>
+<body>
+  <div class="page">
+    <header class="topbar">
+      <div class="identity">
+        <span class="identity-mark" aria-hidden="true">B</span>
+        <div>
+          <div class="identity-kicker">OSFI / BCAR</div>
+          <h1>Canadian Bank Capital</h1>
+        </div>
+      </div>
+      <div class="topbar-right">
+        <span class="source-pill" id="sourcePill">Checking source</span>
+        <a class="docs-link" href="/docs" target="_blank" rel="noreferrer">API docs ↗</a>
+      </div>
+    </header>
+
+    <main>
+      <nav class="view-switch" aria-label="Measure family">
+        <span class="view-switch-label">Measure family</span>
+        <div class="view-switch-options">
+          <button id="ratioView" type="button" aria-pressed="true">Ratios <span>%</span></button>
+          <button id="amountView" type="button" aria-pressed="false">Capital &amp; RWA <span>CAD</span></button>
+        </div>
+      </nav>
+      <section class="controls" aria-label="Analysis filters">
+        <div class="control measure-control">
+          <label for="measureSelect">Measure</label>
+          <select id="measureSelect" aria-label="Measure"></select>
+        </div>
+        <fieldset class="control banks-control">
+          <legend>Institutions</legend>
+          <div class="bank-options" id="bankOptions"></div>
+        </fieldset>
+        <div class="control period-control">
+          <label for="startPeriod">From fiscal quarter</label>
+          <select id="startPeriod" aria-label="From fiscal quarter"></select>
+        </div>
+        <div class="control period-control">
+          <label for="endPeriod">To fiscal quarter</label>
+          <select id="endPeriod" aria-label="To fiscal quarter"></select>
+        </div>
+      </section>
+
+      <div class="error" id="error" role="alert" hidden></div>
+
+      <section class="summary" aria-label="Coverage and source status">
+        <div class="summary-primary">
+          <div class="eyebrow">Current selection</div>
+          <div class="summary-number" id="selectionCount">Loading</div>
+          <div class="summary-caption" id="selectionCaption">Fiscal observations</div>
+        </div>
+        <div class="summary-secondary">
+          <div class="summary-detail" id="coverageSummary">Checking coverage</div>
+          <div class="summary-detail subtle" id="globalQuality"></div>
+          <div class="print-context" id="printSelection"></div>
+        </div>
+        <button class="export-button" id="exportButton" type="button" disabled>Export CSV ↓</button>
+      </section>
+
+      <section class="chart-section" aria-labelledby="chartTitle">
+        <div class="section-heading">
+          <div>
+            <div class="eyebrow">Historical comparison</div>
+            <h2 id="chartTitle">CET1 ratio</h2>
+          </div>
+          <div class="unit-label" id="unitLabel">Percent (%)</div>
+        </div>
+        <div class="legend" id="legend"></div>
+        <div class="chart-scroll">
+          <svg id="chart" role="img" aria-label="Bank capital measures by fiscal quarter" viewBox="0 0 980 340" preserveAspectRatio="xMidYMid meet"></svg>
+        </div>
+        <div class="axis-note">Fiscal quarter · source reporting period, not a calendar quarter-end date</div>
+      </section>
+
+      <section class="coverage-matrix-section" aria-labelledby="matrixTitle">
+        <div class="section-heading">
+          <div>
+            <div class="eyebrow">Full snapshot scope</div>
+            <h2 id="matrixTitle">Coverage by measure and bank</h2>
+          </div>
+          <span class="table-count" id="matrixCount"></span>
+        </div>
+        <p class="matrix-intro" id="matrixIntro">Checking measure-specific coverage</p>
+        <p class="matrix-note">"Missing" counts only expected fiscal-quarter cells within each measure's selected analysis range. Earlier source records may exist but be excluded for comparability; later unreleased quarters are not counted. This table shows the full selected snapshot, independent of the filters above.</p>
+        <div class="matrix-scroll">
+          <table class="matrix-table">
+            <thead><tr><th>Measure / DPA</th><th>Bank</th><th>Selected range</th><th>Observed in selection</th><th>Records</th><th>Numeric</th><th>Expected</th><th>Missing</th></tr></thead>
+            <tbody id="matrixBody"><tr><td colspan="8">Loading coverage</td></tr></tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="table-section" aria-labelledby="tableTitle">
+        <div class="section-heading table-heading">
+          <div>
+            <div class="eyebrow">Source observations</div>
+            <h2 id="tableTitle">Displayed records</h2>
+          </div>
+          <span class="table-count" id="tableCount"></span>
+        </div>
+        <div class="table-scroll">
+          <table>
+            <thead><tr><th>Fiscal quarter</th><th>Institution</th><th>Value</th><th>Unit</th><th>Source row</th></tr></thead>
+            <tbody id="tableBody"><tr><td colspan="5">Loading source records…</td></tr></tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="provenance" aria-label="Source and interpretation">
+        <div class="provenance-main">
+          <div class="eyebrow">Source & interpretation</div>
+          <h2 id="sourceMeasure">CET1 ratio</h2>
+          <p id="sourceLabel"></p>
+          <p class="comparability" id="comparability"></p>
+          <div class="gap-list" id="gapList" hidden></div>
+        </div>
+        <dl class="provenance-facts">
+          <div><dt>DPA</dt><dd id="sourceDpa">—</dd></div>
+          <div><dt>Unit</dt><dd id="sourceUnit">—</dd></div>
+          <div><dt>Snapshot retrieved</dt><dd id="retrievedAt">—</dd></div>
+          <div><dt>Snapshot ID</dt><dd class="mono" id="snapshotId">—</dd></div>
+          <div><dt>Official resource</dt><dd><a id="sourceUrl" href="#" target="_blank" rel="noreferrer">Open Canada ↗</a></dd></div>
+        </dl>
+      </section>
+    </main>
+
+    <footer>Independent study · Reproducible public-data analysis · Fiscal periods only</footer>
+  </div>
+</body>
+</html>

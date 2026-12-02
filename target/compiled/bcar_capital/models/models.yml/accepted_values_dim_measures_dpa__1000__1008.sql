@@ -1,0 +1,22 @@
+
+    
+    
+
+with all_values as (
+
+    select
+        dpa as value_field,
+        count(*) as n_records
+
+    from "revision_test"."analytics"."dim_measures"
+    group by dpa
+
+)
+
+select *
+from all_values
+where value_field not in (
+    '1000','1008'
+)
+
+

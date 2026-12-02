@@ -1,0 +1,20 @@
+{
+  "source": "https://open.canada.ca/data/api/3/action/datastore_search",
+  "resource_id": "fe7617f7-a676-4966-aae3-c4cfbab4b935",
+  "retrieved_utc": "20261123T050240Z",
+  "filters": {
+    "Id": {
+      "27997": "Royal Bank of Canada",
+      "27999": "The Toronto-Dominion Bank",
+      "28002": "National Bank of Canada"
+    }
+  },
+  "records": {
+    "Royal Bank of Canada": 12214,
+    "The Toronto-Dominion Bank": 11512,
+    "National Bank of Canada": 11065
+  },
+  "sha256": "abe28770eef629e0f404cebd1e3a7a3ddc53196b1047255671000a4d7b565112",
+  "bytes": 34620893,
+  "snapshot": "data\\raw\\bcar_api_selected_20261123T050240Z.jsonl"
+}

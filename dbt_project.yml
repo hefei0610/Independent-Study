@@ -1,0 +1,12 @@
+name: bcar_capital
+version: '1.0.0'
+config-version: 2
+profile: bcar
+model-paths: ['models']
+test-paths: ['tests_dbt']
+models:
+  bcar_capital:
+    staging:
+      +materialized: view
+    marts:
+      +materialized: table

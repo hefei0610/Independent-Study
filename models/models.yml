@@ -1,0 +1,252 @@
+version: 2
+
+models:
+  - name: stg_source_snapshots
+    description: One row per ingested raw source version, with acquisition metadata.
+    columns:
+      - name: snapshot_id
+        tests: [not_null, unique]
+      - name: retrieved_at_utc
+        tests: [not_null]
+      - name: source_url
+        tests: [not_null]
+      - name: acquisition_method
+        tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: ['api', 'csv']
+
+  - name: stg_bank_capital_observations
+    description: All selected raw observation versions with original fiscal fields and source lineage.
+    columns:
+      - name: snapshot_id
+        tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('stg_source_snapshots')
+                field: snapshot_id
+      - name: institution_id
+        tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: ['27997', '27999', '28002']
+      - name: fiscal_year
+        tests: [not_null]
+      - name: fiscal_quarter
+        tests: [not_null]
+      - name: dpa
+        tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: ['1000', '1008', '1009', '1189', '1551', '1606', '1639', '1202']
+      - name: original_measure_label
+        tests: [not_null]
+      - name: value_status
+        tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: ['numeric', 'missing', 'invalid']
+
+  - name: stg_snapshot_diffs
+    description: Snapshot-level added, removed, and changed counts written by ingestion.
+    columns:
+      - name: from_snapshot_id
+        tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('stg_source_snapshots')
+                field: snapshot_id
+      - name: to_snapshot_id
+        tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('stg_source_snapshots')
+                field: snapshot_id
+
+  - name: stg_scope_loads
+    description: Selection scopes applied to a source snapshot without changing its raw content hash or original manifest.
+    columns:
+      - name: snapshot_id
+        tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('stg_source_snapshots')
+                field: snapshot_id
+      - name: scope_id
+        tests: [not_null]
+      - name: selected_observation_count
+        tests: [not_null]
+
+  - name: int_current_snapshot
+    description: One source version chosen by retrieval time, then load time and hash.
+    columns:
+      - name: snapshot_id
+        tests:
+          - not_null
+          - unique
+          - relationships:
+              arguments:
+                to: ref('stg_source_snapshots')
+                field: snapshot_id
+
+  - name: dim_institutions
+    description: Verified selected institution IDs, legal names, and industry group from the current source.
+    columns:
+      - name: institution_id
+        tests:
+          - not_null
+          - unique
+          - accepted_values:
+              arguments:
+                values: ['27997', '27999', '28002']
+      - name: institution_name
+        tests: [not_null]
+
+  - name: dim_measures
+    description: Eight separately identified ratios and capital/RWA amounts with DPA-specific starts and units.
+    columns:
+      - name: dpa
+        tests:
+          - not_null
+          - unique
+          - accepted_values:
+              arguments:
+                values: ['1000', '1008', '1009', '1189', '1551', '1606', '1639', '1202']
+      - name: measure_code
+        tests: [not_null, unique]
+      - name: measure_label
+        tests: [not_null]
+      - name: unit_symbol
+        tests:
+          - accepted_values:
+              arguments:
+                values: ['%', 'CAD thousands']
+      - name: unit_family
+        tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: ['ratio', 'amount']
+      - name: start_period_index
+        tests: [not_null]
+
+  - name: dim_fiscal_periods
+    description: Fiscal quarter spine from Q1 2023 through the latest current-source fiscal quarter; no calendar dates.
+    columns:
+      - name: fiscal_period_index
+        tests: [not_null, unique]
+      - name: fiscal_year
+        tests: [not_null]
+      - name: fiscal_quarter
+        tests: [not_null]
+
+  - name: fct_bank_capital_observations
+    description: Current-snapshot selected capital observations at institution x DPA x fiscal-quarter grain.
+    columns:
+      - name: snapshot_id
+        tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('stg_source_snapshots')
+                field: snapshot_id
+      - name: institution_id
+        tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_institutions')
+                field: institution_id
+      - name: dpa
+        tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_measures')
+                field: dpa
+      - name: fiscal_year
+        tests: [not_null]
+      - name: fiscal_quarter
+        tests: [not_null]
+      - name: numeric_value
+        tests: [not_null]
+      - name: source_record_json
+        tests: [not_null]
+
+  - name: fct_bank_capital_all_versions
+    description: Audit fact with every ingested snapshot, keyed by snapshot plus natural observation key.
+    columns:
+      - name: snapshot_id
+        tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('stg_source_snapshots')
+                field: snapshot_id
+
+  - name: fct_bank_measure_coverage
+    description: Expected current bank x measure x fiscal-quarter cells and their status.
+    columns:
+      - name: snapshot_id
+        tests: [not_null]
+      - name: institution_id
+        tests: [not_null]
+      - name: dpa
+        tests: [not_null]
+      - name: fiscal_year
+        tests: [not_null]
+      - name: fiscal_quarter
+        tests: [not_null]
+      - name: coverage_status
+        tests:
+          - accepted_values:
+              arguments:
+                values: ['present_numeric', 'missing_observation', 'missing_or_invalid_value']
+
+  - name: fct_source_version_changes
+    description: Ingestion's version-pair comparison with added, removed, changed counts and details.
+    columns:
+      - name: from_snapshot_id
+        tests: [not_null]
+      - name: to_snapshot_id
+        tests: [not_null]
+
+  - name: fct_source_observation_revisions
+    description: One added, removed, or changed observation per source-version pair and natural key.
+    columns:
+      - name: from_snapshot_id
+        tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('stg_source_snapshots')
+                field: snapshot_id
+      - name: to_snapshot_id
+        tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('stg_source_snapshots')
+                field: snapshot_id
+      - name: change_type
+        tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: ['added', 'removed', 'changed']
+      - name: institution_id
+        tests: [not_null]
+      - name: fiscal_year
+        tests: [not_null]
+      - name: fiscal_quarter
+        tests: [not_null]
+      - name: dpa
+        tests: [not_null]

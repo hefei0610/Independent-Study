@@ -1,0 +1,10 @@
+{
+  "source": "https://open.canada.ca/data/dataset/91ed76b4-a1a2-4f87-9c4c-59cd64f7a9de/resource/fe7617f7-a676-4966-aae3-c4cfbab4b935/download/banks_quarterly_ba.csv",
+  "resource_id": "fe7617f7-a676-4966-aae3-c4cfbab4b935",
+  "retrieval_started_utc": "2026-11-23T04:54:49Z",
+  "retrieval_completed_utc": "2026-11-23T04:59:37Z",
+  "snapshot": "data/raw/banks_quarterly_ba_2026-11-23.csv",
+  "bytes": 150354097,
+  "rows": 304221,
+  "sha256": "a0ebe7b2ef28f5f1254631e62e0c24bab29f13dc09895d8a89e70ba8ee452450"
+}

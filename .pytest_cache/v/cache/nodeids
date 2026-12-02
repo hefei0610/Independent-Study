@@ -1,0 +1,18 @@
+[
+  "tests/test_api.py::test_current_baseline_and_lineage",
+  "tests/test_api.py::test_dimensions_coverage_quality_and_dashboard",
+  "tests/test_api.py::test_expanded_amount_and_ratio_windows",
+  "tests/test_api.py::test_invalid_and_empty_filters",
+  "tests/test_api.py::test_measure_specific_coverage_matrix",
+  "tests/test_api.py::test_missing_database_and_models_have_actionable_errors",
+  "tests/test_api.py::test_multi_bank_filters_and_result_limit",
+  "tests/test_ingestion.py::test_api_exposes_synthetic_missing_value",
+  "tests/test_ingestion.py::test_api_pagination_checks_all_pages_and_rejects_incomplete",
+  "tests/test_ingestion.py::test_changed_value_keeps_both_versions_and_records_diff",
+  "tests/test_ingestion.py::test_dbt_models_synthetic_revision",
+  "tests/test_ingestion.py::test_expanded_scope_preserves_original_source_manifest",
+  "tests/test_ingestion.py::test_idempotent_replay_and_order_independent_hash",
+  "tests/test_ingestion.py::test_incomplete_api_scope_falls_back_to_csv",
+  "tests/test_ingestion.py::test_missing_and_invalid_values_are_not_zero",
+  "tests/test_ingestion.py::test_missing_coverage_rejected"
+]

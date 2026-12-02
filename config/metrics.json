@@ -1,0 +1,90 @@
+[
+  {
+    "dpa": "1000",
+    "measure_code": "cet1_ratio",
+    "measure_label": "Common Equity Tier 1 (CET1) capital ratio (%)",
+    "display_name": "CET1 ratio",
+    "unit_symbol": "%",
+    "unit_family": "ratio",
+    "start_year": 2023,
+    "start_quarter": 1,
+    "comparability_note": "Source CET1 ratio. Fiscal quarters are not calendar dates."
+  },
+  {
+    "dpa": "1008",
+    "measure_code": "tier1_ratio_before_floor",
+    "measure_label": "BA, Ratio Calculations, Tier 1 capital ratio (%) - before floor",
+    "display_name": "Before-floor Tier 1 ratio",
+    "unit_symbol": "%",
+    "unit_family": "ratio",
+    "start_year": 2023,
+    "start_quarter": 1,
+    "comparability_note": "Before-floor denominator. Do not splice with older unqualified Tier 1 ratio DPA 1001."
+  },
+  {
+    "dpa": "1009",
+    "measure_code": "total_ratio_before_floor",
+    "measure_label": "Ratio Calculations - Total Ratio (%) - before floor",
+    "display_name": "Before-floor Total ratio",
+    "unit_symbol": "%",
+    "unit_family": "ratio",
+    "start_year": 2023,
+    "start_quarter": 2,
+    "comparability_note": "Distinct before-floor series; not established as equivalent to older Total capital ratio DPA 1002 or an after-floor total ratio."
+  },
+  {
+    "dpa": "1189",
+    "measure_code": "risk_based_tlac_ratio",
+    "measure_label": "BA, Ratio Calculations - TLAC ratio (%)",
+    "display_name": "Risk-based TLAC ratio",
+    "unit_symbol": "%",
+    "unit_family": "ratio",
+    "start_year": 2023,
+    "start_quarter": 2,
+    "comparability_note": "BCAR risk-based TLAC for D-SIBs. It is not the leverage-based TLAC ratio from the separate LR return."
+  },
+  {
+    "dpa": "1551",
+    "measure_code": "cet1_capital_net",
+    "measure_label": "Net common equity tier 1 capital (after all deductions)",
+    "display_name": "Net CET1 capital",
+    "unit_symbol": "CAD thousands",
+    "unit_family": "amount",
+    "start_year": 2026,
+    "start_quarter": 1,
+    "comparability_note": "Only observed from fiscal Q1 2026; no older amount DPA is spliced into this series. Source amounts are thousands of Canadian dollars."
+  },
+  {
+    "dpa": "1606",
+    "measure_code": "tier1_capital_adjusted_net",
+    "measure_label": "Adjusted Net Tier 1 Capital",
+    "display_name": "Adjusted net Tier 1 capital",
+    "unit_symbol": "CAD thousands",
+    "unit_family": "amount",
+    "start_year": 2023,
+    "start_quarter": 2,
+    "comparability_note": "Adjusted net Tier 1 capital amount, not the before-floor Tier 1 ratio. Source amounts are CAD thousands."
+  },
+  {
+    "dpa": "1639",
+    "measure_code": "total_capital_amount",
+    "measure_label": "Total Capital",
+    "display_name": "Total regulatory capital",
+    "unit_symbol": "CAD thousands",
+    "unit_family": "amount",
+    "start_year": 2023,
+    "start_quarter": 2,
+    "comparability_note": "Total capital amount from the capital-elements schedule. Do not infer an after-floor ratio from this amount."
+  },
+  {
+    "dpa": "1202",
+    "measure_code": "adjusted_rwa",
+    "measure_label": "BA, Ratio Calculations, Adjusted risk-weighted assets",
+    "display_name": "Adjusted risk-weighted assets",
+    "unit_symbol": "CAD thousands",
+    "unit_family": "amount",
+    "start_year": 2023,
+    "start_quarter": 2,
+    "comparability_note": "Adjusted RWA, distinct from before-floor RWA DPA 1200. Source amounts are CAD thousands."
+  }
+]

@@ -1,0 +1,3325 @@
+[
+  {
+    "dpa": "1000",
+    "labels": [
+      "Common Equity Tier 1 (CET1) capital ratio (%)"
+    ],
+    "rows": 147,
+    "banks": {
+      "27997": {
+        "count": 49,
+        "first": [
+          "2014",
+          "Q3 - 2014"
+        ],
+        "last": [
+          "2026",
+          "Q3 - 2026"
+        ]
+      },
+      "27999": {
+        "count": 49,
+        "first": [
+          "2014",
+          "Q3 - 2014"
+        ],
+        "last": [
+          "2026",
+          "Q3 - 2026"
+        ]
+      },
+      "28002": {
+        "count": 49,
+        "first": [
+          "2014",
+          "Q3 - 2014"
+        ],
+        "last": [
+          "2026",
+          "Q3 - 2026"
+        ]
+      }
+    },
+    "sample_values": [
+      "13.49",
+      "13.53",
+      "13.67"
+    ]
+  },
+  {
+    "dpa": "1001",
+    "labels": [
+      "BA, Ratio Calculations, Tier 1 capital ratio (%)",
+      "Ratio Calculations - Tier 1 Ratio (%)"
+    ],
+    "rows": 120,
+    "banks": {
+      "27997": {
+        "count": 40,
+        "first": [
+          "2008",
+          "Q1 - 2008"
+        ],
+        "last": [
+          "2017",
+          "Q4 - 2017"
+        ]
+      },
+      "27999": {
+        "count": 40,
+        "first": [
+          "2008",
+          "Q1 - 2008"
+        ],
+        "last": [
+          "2017",
+          "Q4 - 2017"
+        ]
+      },
+      "28002": {
+        "count": 40,
+        "first": [
+          "2008",
+          "Q1 - 2008"
+        ],
+        "last": [
+          "2017",
+          "Q4 - 2017"
+        ]
+      }
+    },
+    "sample_values": [
+      "12.26",
+      "12.46",
+      "12.12"
+    ]
+  },
+  {
+    "dpa": "1002",
+    "labels": [
+      "BA, Ratio Calculations, Total capital ratio (%)",
+      "Ratio Calculations - Total Ratio (%)"
+    ],
+    "rows": 120,
+    "banks": {
+      "27997": {
+        "count": 40,
+        "first": [
+          "2008",
+          "Q1 - 2008"
+        ],
+        "last": [
+          "2017",
+          "Q4 - 2017"
+        ]
+      },
+      "27999": {
+        "count": 40,
+        "first": [
+          "2008",
+          "Q1 - 2008"
+        ],
+        "last": [
+          "2017",
+          "Q4 - 2017"
+        ]
+      },
+      "28002": {
+        "count": 40,
+        "first": [
+          "2008",
+          "Q1 - 2008"
+        ],
+        "last": [
+          "2017",
+          "Q4 - 2017"
+        ]
+      }
+    },
+    "sample_values": [
+      "14.13",
+      "14.41",
+      "14.10"
+    ]
+  },
+  {
+    "dpa": "1003",
+    "labels": [
+      "Ratio Calculations - Adjusted net tier 1 capital"
+    ],
+    "rows": 216,
+    "banks": {
+      "27997": {
+        "count": 72,
+        "first": [
+          "2008",
+          "Q1 - 2008"
+        ],
+        "last": [
+          "2025",
+          "Q4 - 2025"
+        ]
+      },
+      "27999": {
+        "count": 72,
+        "first": [
+          "2008",
+          "Q1 - 2008"
+        ],
+        "last": [
+          "2025",
+          "Q4 - 2025"
+        ]
+      },
+      "28002": {
+        "count": 72,
+        "first": [
+          "2008",
+          "Q1 - 2008"
+        ],
+        "last": [
+          "2025",
+          "Q4 - 2025"
+        ]
+      }
+    },
+    "sample_values": [
+      "110393185.00",
+      "107155339.00",
+      "103194172.00"
+    ]
+  },
+  {
+    "dpa": "1004",
+    "labels": [
+      "Ratio Calculations - Total capital"
+    ],
+    "rows": 216,
+    "banks": {
+      "27997": {
+        "count": 72,
+        "first": [
+          "2008",
+          "Q1 - 2008"
+        ],
+        "last": [
+          "2025",
+          "Q4 - 2025"
+        ]
+      },
+      "27999": {
+        "count": 72,
+        "first": [
+          "2008",
+          "Q1 - 2008"
+        ],
+        "last": [
+          "2025",
+          "Q4 - 2025"
+        ]
+      },
+      "28002": {
+        "count": 72,
+        "first": [
+          "2008",
+          "Q1 - 2008"
+        ],
+        "last": [
+          "2025",
+          "Q4 - 2025"
+        ]
+      }
+    },
+    "sample_values": [
+      "122398889.00",
+      "119848143.00",
+      "116237101.00"
+    ]
+  },
+  {
+    "dpa": "1007",
+    "labels": [
+      "Ratio Calculations - Adjusted risk-weighted assets"
+    ],
+    "rows": 78,
+    "banks": {
+      "27997": {
+        "count": 26,
+        "first": [
+          "2008",
+          "Q1 - 2008"
+        ],
+        "last": [
+          "2014",
+          "Q2 - 2014"
+        ]
+      },
+      "27999": {
+        "count": 26,
+        "first": [
+          "2008",
+          "Q1 - 2008"
+        ],
+        "last": [
+          "2014",
+          "Q2 - 2014"
+        ]
+      },
+      "28002": {
+        "count": 26,
+        "first": [
+          "2008",
+          "Q1 - 2008"
+        ],
+        "last": [
+          "2014",
+          "Q2 - 2014"
+        ]
+      }
+    },
+    "sample_values": [
+      "349094359.00",
+      "341751725.00",
+      "318981052.00"
+    ]
+  },
+  {
+    "dpa": "1008",
+    "labels": [
+      "BA, Ratio Calculations, Tier 1 capital ratio (%) - before floor"
+    ],
+    "rows": 147,
+    "banks": {
+      "27997": {
+        "count": 49,
+        "first": [
+          "2014",
+          "Q3 - 2014"
+        ],
+        "last": [
+          "2026",
+          "Q3 - 2026"
+        ]
+      },
+      "27999": {
+        "count": 49,
+        "first": [
+          "2014",
+          "Q3 - 2014"
+        ],
+        "last": [
+          "2026",
+          "Q3 - 2026"
+        ]
+      },
+      "28002": {
+        "count": 49,
+        "first": [
+          "2014",
+          "Q3 - 2014"
+        ],
+        "last": [
+          "2026",
+          "Q3 - 2026"
+        ]
+      }
+    },
+    "sample_values": [
+      "14.92",
+      "15.02",
+      "15.18"
+    ]
+  },
+  {
+    "dpa": "1009",
+    "labels": [
+      "Ratio Calculations - Total Ratio (%) - before floor"
+    ],
+    "rows": 147,
+    "banks": {
+      "27997": {
+        "count": 49,
+        "first": [
+          "2014",
+          "Q3 - 2014"
+        ],
+        "last": [
+          "2026",
+          "Q3 - 2026"
+        ]
+      },
+      "27999": {
+        "count": 49,
+        "first": [
+          "2014",
+          "Q3 - 2014"
+        ],
+        "last": [
+          "2026",
+          "Q3 - 2026"
+        ]
+      },
+      "28002": {
+        "count": 49,
+        "first": [
+          "2014",
+          "Q3 - 2014"
+        ],
+        "last": [
+          "2026",
+          "Q3 - 2026"
+        ]
+      }
+    },
+    "sample_values": [
+      "16.70",
+      "16.87",
+      "16.84"
+    ]
+  },
+  {
+    "dpa": "1022",
+    "labels": [
+      "Transitional Ratio Calculations - Transitional common equity tier 1 ratio (%)"
+    ],
+    "rows": 60,
+    "banks": {
+      "27997": {
+        "count": 20,
+        "first": [
+          "2013",
+          "Q1 - 2013"
+        ],
+        "last": [
+          "2017",
+          "Q4 - 2017"
+        ]
+      },
+      "27999": {
+        "count": 20,
+        "first": [
+          "2013",
+          "Q1 - 2013"
+        ],
+        "last": [
+          "2017",
+          "Q4 - 2017"
+        ]
+      },
+      "28002": {
+        "count": 20,
+        "first": [
+          "2013",
+          "Q1 - 2013"
+        ],
+        "last": [
+          "2017",
+          "Q4 - 2017"
+        ]
+      }
+    },
+    "sample_values": [
+      "11.33",
+      "11.43",
+      "11.14"
+    ]
+  },
+  {
+    "dpa": "1141",
+    "labels": [
+      "Assets to Capital Multiple - Total adjusted net tier 1 and adjusted tier 2 capital for purposes of ACM"
+    ],
+    "rows": 84,
+    "banks": {
+      "27997": {
+        "count": 28,
+        "first": [
+          "2008",
+          "Q1 - 2008"
+        ],
+        "last": [
+          "2014",
+          "Q4 - 2014"
+        ]
+      },
+      "27999": {
+        "count": 28,
+        "first": [
+          "2008",
+          "Q1 - 2008"
+        ],
+        "last": [
+          "2014",
+          "Q4 - 2014"
+        ]
+      },
+      "28002": {
+        "count": 28,
+        "first": [
+          "2008",
+          "Q1 - 2008"
+        ],
+        "last": [
+          "2014",
+          "Q4 - 2014"
+        ]
+      }
+    },
+    "sample_values": [
+      "52022651.00",
+      "50229253.00",
+      "48441648.00"
+    ]
+  },
+  {
+    "dpa": "1189",
+    "labels": [
+      "BA, Ratio Calculations - TLAC ratio (%)"
+    ],
+    "rows": 93,
+    "banks": {
+      "27997": {
+        "count": 31,
+        "first": [
+          "2019",
+          "Q1 - 2019"
+        ],
+        "last": [
+          "2026",
+          "Q3 - 2026"
+        ]
+      },
+      "27999": {
+        "count": 31,
+        "first": [
+          "2019",
+          "Q1 - 2019"
+        ],
+        "last": [
+          "2026",
+          "Q3 - 2026"
+        ]
+      },
+      "28002": {
+        "count": 31,
+        "first": [
+          "2019",
+          "Q1 - 2019"
+        ],
+        "last": [
+          "2026",
+          "Q3 - 2026"
+        ]
+      }
+    },
+    "sample_values": [
+      "30.91",
+      "31.41",
+      "30.92"
+    ]
+  },
+  {
+    "dpa": "1195",
+    "labels": [
+      "BA, Ratio Calculations - Total Loss Absorbing Capacity (TLAC) available"
+    ],
+    "rows": 104,
+    "banks": {
+      "27997": {
+        "count": 35,
+        "first": [
+          "2018",
+          "Q1 - 2018"
+        ],
+        "last": [
+          "2026",
+          "Q3 - 2026"
+        ]
+      },
+      "27999": {
+        "count": 34,
+        "first": [
+          "2018",
+          "Q2 - 2018"
+        ],
+        "last": [
+          "2026",
+          "Q3 - 2026"
+        ]
+      },
+      "28002": {
+        "count": 35,
+        "first": [
+          "2018",
+          "Q1 - 2018"
+        ],
+        "last": [
+          "2026",
+          "Q3 - 2026"
+        ]
+      }
+    },
+    "sample_values": [
+      "240463055.00",
+      "235103825.00",
+      "227152318.00"
+    ]
+  },
+  {
+    "dpa": "1200",
+    "labels": [
+      "BA, Ratio Calculations, Risk-weighted assets (before floor)"
+    ],
+    "rows": 93,
+    "banks": {
+      "27997": {
+        "count": 31,
+        "first": [
+          "2019",
+          "Q1 - 2019"
+        ],
+        "last": [
+          "2026",
+          "Q3 - 2026"
+        ]
+      },
+      "27999": {
+        "count": 31,
+        "first": [
+          "2019",
+          "Q1 - 2019"
+        ],
+        "last": [
+          "2026",
+          "Q3 - 2026"
+        ]
+      },
+      "28002": {
+        "count": 31,
+        "first": [
+          "2019",
+          "Q1 - 2019"
+        ],
+        "last": [
+          "2026",
+          "Q3 - 2026"
+        ]
+      }
+    },
+    "sample_values": [
+      "777987313.00",
+      "748589729.00",
+      "734692512.00"
+    ]
+  },
+  {
+    "dpa": "1202",
+    "labels": [
+      "BA, Ratio Calculations, Adjusted risk-weighted assets"
+    ],
+    "rows": 93,
+    "banks": {
+      "27997": {
+        "count": 31,
+        "first": [
+          "2019",
+          "Q1 - 2019"
+        ],
+        "last": [
+          "2026",
+          "Q3 - 2026"
+        ]
+      },
+      "27999": {
+        "count": 31,
+        "first": [
+          "2019",
+          "Q1 - 2019"
+        ],
+        "last": [
+          "2026",
+          "Q3 - 2026"
+        ]
+      },
+      "28002": {
+        "count": 31,
+        "first": [
+          "2019",
+          "Q1 - 2019"
+        ],
+        "last": [
+          "2026",
+          "Q3 - 2026"
+        ]
+      }
+    },
+    "sample_values": [
+      "777987313.00",
+      "748589729.00",
+      "734692512.00"
+    ]
+  },
+  {
+    "dpa": "1392",
+    "labels": [
+      "Credit Risk - Total - Risk-weighted assets - Adjusted"
+    ],
+    "rows": 225,
+    "banks": {
+      "27997": {
+        "count": 75,
+        "first": [
+          "2008",
+          "Q1 - 2008"
+        ],
+        "last": [
+          "2026",
+          "Q3 - 2026"
+        ]
+      },
+      "27999": {
+        "count": 75,
+        "first": [
+          "2008",
+          "Q1 - 2008"
+        ],
+        "last": [
+          "2026",
+          "Q3 - 2026"
+        ]
+      },
+      "28002": {
+        "count": 75,
+        "first": [
+          "2008",
+          "Q1 - 2008"
+        ],
+        "last": [
+          "2026",
+          "Q3 - 2026"
+        ]
+      }
+    },
+    "sample_values": [
+      "630182303.00",
+      "606834773.00",
+      "593246536.00"
+    ]
+  },
+  {
+    "dpa": "1462",
+    "labels": [
+      "Market Risk - Risk-weighted assets"
+    ],
+    "rows": 216,
+    "banks": {
+      "27997": {
+        "count": 72,
+        "first": [
+          "2008",
+          "Q1 - 2008"
+        ],
+        "last": [
+          "2025",
+          "Q4 - 2025"
+        ]
+      },
+      "27999": {
+        "count": 72,
+        "first": [
+          "2008",
+          "Q1 - 2008"
+        ],
+        "last": [
+          "2025",
+          "Q4 - 2025"
+        ]
+      },
+      "28002": {
+        "count": 72,
+        "first": [
+          "2008",
+          "Q1 - 2008"
+        ],
+        "last": [
+          "2025",
+          "Q4 - 2025"
+        ]
+      }
+    },
+    "sample_values": [
+      "41505875.00",
+      "37935813.00",
+      "39287400.00"
+    ]
+  },
+  {
+    "dpa": "1470",
+    "labels": [
+      "Operational Risk - Risk-weighted assets"
+    ],
+    "rows": 225,
+    "banks": {
+      "27997": {
+        "count": 75,
+        "first": [
+          "2008",
+          "Q1 - 2008"
+        ],
+        "last": [
+          "2026",
+          "Q3 - 2026"
+        ]
+      },
+      "27999": {
+        "count": 75,
+        "first": [
+          "2008",
+          "Q1 - 2008"
+        ],
+        "last": [
+          "2026",
+          "Q3 - 2026"
+        ]
+      },
+      "28002": {
+        "count": 75,
+        "first": [
+          "2008",
+          "Q1 - 2008"
+        ],
+        "last": [
+          "2026",
+          "Q3 - 2026"
+        ]
+      }
+    },
+    "sample_values": [
+      "107760272.00",
+      "104243531.00",
+      "100948313.00"
+    ]
+  },
+  {
+    "dpa": "1472",
+    "labels": [
+      "BA, Summary of Risk-weighted Assets, Total Risk-Weighted Assets",
+      "Total Risk-Weighted Assets",
+      "Total Risk-Weighted Assets before adjustment for CVA phase-in"
+    ],
+    "rows": 216,
+    "banks": {
+      "27997": {
+        "count": 72,
+        "first": [
+          "2008",
+          "Q1 - 2008"
+        ],
+        "last": [
+          "2025",
+          "Q4 - 2025"
+        ]
+      },
+      "27999": {
+        "count": 72,
+        "first": [
+          "2008",
+          "Q1 - 2008"
+        ],
+        "last": [
+          "2025",
+          "Q4 - 2025"
+        ]
+      },
+      "28002": {
+        "count": 72,
+        "first": [
+          "2008",
+          "Q1 - 2008"
+        ],
+        "last": [
+          "2025",
+          "Q4 - 2025"
+        ]
+      }
+    },
+    "sample_values": [
+      "730225127.00",
+      "723154542.00",
+      "703920447.00"
+    ]
+  },
+  {
+    "dpa": "1474",
+    "labels": [
+      "Credit valuation adjustment adjustment - Tier 1 Scalar"
+    ],
+    "rows": 54,
+    "banks": {
+      "27997": {
+        "count": 18,
+        "first": [
+          "2014",
+          "Q3 - 2014"
+        ],
+        "last": [
+          "2018",
+          "Q4 - 2018"
+        ]
+      },
+      "27999": {
+        "count": 18,
+        "first": [
+          "2014",
+          "Q3 - 2014"
+        ],
+        "last": [
+          "2018",
+          "Q4 - 2018"
+        ]
+      },
+      "28002": {
+        "count": 18,
+        "first": [
+          "2014",
+          "Q3 - 2014"
+        ],
+        "last": [
+          "2018",
+          "Q4 - 2018"
+        ]
+      }
+    },
+    "sample_values": [
+      "0.83",
+      "0.83",
+      "0.83"
+    ]
+  },
+  {
+    "dpa": "1478",
+    "labels": [
+      "Credit valuation adjustment adjustment - Tier 1 RWA after adjustment"
+    ],
+    "rows": 54,
+    "banks": {
+      "27997": {
+        "count": 18,
+        "first": [
+          "2014",
+          "Q3 - 2014"
+        ],
+        "last": [
+          "2018",
+          "Q4 - 2018"
+        ]
+      },
+      "27999": {
+        "count": 18,
+        "first": [
+          "2014",
+          "Q3 - 2014"
+        ],
+        "last": [
+          "2018",
+          "Q4 - 2018"
+        ]
+      },
+      "28002": {
+        "count": 18,
+        "first": [
+          "2014",
+          "Q3 - 2014"
+        ],
+        "last": [
+          "2018",
+          "Q4 - 2018"
+        ]
+      }
+    },
+    "sample_values": [
+      "495993341.00",
+      "498422342.00",
+      "488699329.00"
+    ]
+  },
+  {
+    "dpa": "1514",
+    "labels": [
+      "Tier 1 - Common shares for accounting purposes"
+    ],
+    "rows": 216,
+    "banks": {
+      "27997": {
+        "count": 72,
+        "first": [
+          "2008",
+          "Q1 - 2008"
+        ],
+        "last": [
+          "2025",
+          "Q4 - 2025"
+        ]
+      },
+      "27999": {
+        "count": 72,
+        "first": [
+          "2008",
+          "Q1 - 2008"
+        ],
+        "last": [
+          "2025",
+          "Q4 - 2025"
+        ]
+      },
+      "28002": {
+        "count": 72,
+        "first": [
+          "2008",
+          "Q1 - 2008"
+        ],
+        "last": [
+          "2025",
+          "Q4 - 2025"
+        ]
+      }
+    },
+    "sample_values": [
+      "20752861.00",
+      "20872270.00",
+      "20820645.00"
+    ]
+  },
+  {
+    "dpa": "1515",
+    "labels": [
+      "Tier 1 - Trading in short positions of own shares (gross)"
+    ],
+    "rows": 30,
+    "banks": {
+      "27997": {
+        "count": 16,
+        "first": [
+          "2008",
+          "Q1 - 2008"
+        ],
+        "last": [
+          "2011",
+          "Q4 - 2011"
+        ]
+      },
+      "28002": {
+        "count": 14,
+        "first": [
+          "2008",
+          "Q1 - 2008"
+        ],
+        "last": [
+          "2011",
+          "Q3 - 2011"
+        ]
+      }
+    },
+    "sample_values": [
+      "47702.00",
+      "33827.00",
+      "67180.00"
+    ]
+  },
+  {
+    "dpa": "1518",
+    "labels": [
+      "Tier 1 - Retained earnings for accounting purposes"
+    ],
+    "rows": 216,
+    "banks": {
+      "27997": {
+        "count": 72,
+        "first": [
+          "2008",
+          "Q1 - 2008"
+        ],
+        "last": [
+          "2025",
+          "Q4 - 2025"
+        ]
+      },
+      "27999": {
+        "count": 72,
+        "first": [
+          "2008",
+          "Q1 - 2008"
+        ],
+        "last": [
+          "2025",
+          "Q4 - 2025"
+        ]
+      },
+      "28002": {
+        "count": 72,
+        "first": [
+          "2008",
+          "Q1 - 2008"
+        ],
+        "last": [
+          "2025",
+          "Q4 - 2025"
+        ]
+      }
+    },
+    "sample_values": [
+      "96606276.00",
+      "94652429.00",
+      "92694768.00"
+    ]
+  },
+  {
+    "dpa": "1519",
+    "labels": [
+      "Tier 1 - Accumulated net after-tax fair value gain/(loss) arising from changes in institution's own credit risk"
+    ],
+    "rows": 24,
+    "banks": {
+      "27997": {
+        "count": 20,
+        "first": [
+          "2008",
+          "Q1 - 2008"
+        ],
+        "last": [
+          "2012",
+          "Q4 - 2012"
+        ]
+      },
+      "27999": {
+        "count": 4,
+        "first": [
+          "2012",
+          "Q1 - 2012"
+        ],
+        "last": [
+          "2012",
+          "Q4 - 2012"
+        ]
+      }
+    },
+    "sample_values": [
+      "30000.00",
+      "59000.00",
+      "2000.00"
+    ]
+  },
+  {
+    "dpa": "1520",
+    "labels": [
+      "Tier 1 - After-tax fair value gains (losses) on own-use property on conversion to IFRS - cost model"
+    ],
+    "rows": 6,
+    "banks": {
+      "28002": {
+        "count": 6,
+        "first": [
+          "2013",
+          "Q1 - 2013"
+        ],
+        "last": [
+          "2014",
+          "Q2 - 2014"
+        ]
+      }
+    },
+    "sample_values": [
+      "25500.00",
+      "25500.00",
+      "25500.00"
+    ]
+  },
+  {
+    "dpa": "1523",
+    "labels": [
+      "Tier 1 - Adjustment for transition to measurement base under IFRS"
+    ],
+    "rows": 12,
+    "banks": {
+      "27997": {
+        "count": 4,
+        "first": [
+          "2012",
+          "Q1 - 2012"
+        ],
+        "last": [
+          "2012",
+          "Q4 - 2012"
+        ]
+      },
+      "27999": {
+        "count": 4,
+        "first": [
+          "2012",
+          "Q1 - 2012"
+        ],
+        "last": [
+          "2012",
+          "Q4 - 2012"
+        ]
+      },
+      "28002": {
+        "count": 4,
+        "first": [
+          "2012",
+          "Q1 - 2012"
+        ],
+        "last": [
+          "2012",
+          "Q4 - 2012"
+        ]
+      }
+    },
+    "sample_values": [
+      "444378.00",
+      "888755.00",
+      "1333133.00"
+    ]
+  },
+  {
+    "dpa": "1525",
+    "labels": [
+      "CET1 - AOCI for capital purposes",
+      "Common equity tier 1 - Accumulated other comprehensive income for capital purposes"
+    ],
+    "rows": 165,
+    "banks": {
+      "27997": {
+        "count": 55,
+        "first": [
+          "2013",
+          "Q1 - 2013"
+        ],
+        "last": [
+          "2026",
+          "Q3 - 2026"
+        ]
+      },
+      "27999": {
+        "count": 55,
+        "first": [
+          "2013",
+          "Q1 - 2013"
+        ],
+        "last": [
+          "2026",
+          "Q3 - 2026"
+        ]
+      },
+      "28002": {
+        "count": 55,
+        "first": [
+          "2013",
+          "Q1 - 2013"
+        ],
+        "last": [
+          "2026",
+          "Q3 - 2026"
+        ]
+      }
+    },
+    "sample_values": [
+      "7801041.00",
+      "5982450.00",
+      "6397356.00"
+    ]
+  },
+  {
+    "dpa": "1526",
+    "labels": [
+      "CET1 - Gross common equity tier 1 capital",
+      "Common equity tier 1 - Gross common equity tier 1 capital"
+    ],
+    "rows": 165,
+    "banks": {
+      "27997": {
+        "count": 55,
+        "first": [
+          "2013",
+          "Q1 - 2013"
+        ],
+        "last": [
+          "2026",
+          "Q3 - 2026"
+        ]
+      },
+      "27999": {
+        "count": 55,
+        "first": [
+          "2013",
+          "Q1 - 2013"
+        ],
+        "last": [
+          "2026",
+          "Q3 - 2026"
+        ]
+      },
+      "28002": {
+        "count": 55,
+        "first": [
+          "2013",
+          "Q1 - 2013"
+        ],
+        "last": [
+          "2026",
+          "Q3 - 2026"
+        ]
+      }
+    },
+    "sample_values": [
+      "133891744.00",
+      "129804339.00",
+      "128816256.00"
+    ]
+  },
+  {
+    "dpa": "1535",
+    "labels": [
+      "Gross Tier 1 Deduction - Goodwill"
+    ],
+    "rows": 216,
+    "banks": {
+      "27997": {
+        "count": 72,
+        "first": [
+          "2008",
+          "Q1 - 2008"
+        ],
+        "last": [
+          "2025",
+          "Q4 - 2025"
+        ]
+      },
+      "27999": {
+        "count": 72,
+        "first": [
+          "2008",
+          "Q1 - 2008"
+        ],
+        "last": [
+          "2025",
+          "Q4 - 2025"
+        ]
+      },
+      "28002": {
+        "count": 72,
+        "first": [
+          "2008",
+          "Q1 - 2008"
+        ],
+        "last": [
+          "2025",
+          "Q4 - 2025"
+        ]
+      }
+    },
+    "sample_values": [
+      "19245274.00",
+      "19153166.00",
+      "19138842.00"
+    ]
+  },
+  {
+    "dpa": "1536",
+    "labels": [
+      "Gross Tier 1 Deduction - Designated intangible assets in excess of limit"
+    ],
+    "rows": 165,
+    "banks": {
+      "27997": {
+        "count": 52,
+        "first": [
+          "2013",
+          "Q1 - 2013"
+        ],
+        "last": [
+          "2025",
+          "Q4 - 2025"
+        ]
+      },
+      "27999": {
+        "count": 57,
+        "first": [
+          "2008",
+          "Q1 - 2008"
+        ],
+        "last": [
+          "2025",
+          "Q4 - 2025"
+        ]
+      },
+      "28002": {
+        "count": 56,
+        "first": [
+          "2009",
+          "Q4 - 2009"
+        ],
+        "last": [
+          "2025",
+          "Q4 - 2025"
+        ]
+      }
+    },
+    "sample_values": [
+      "2529105.00",
+      "2643919.00",
+      "2767536.00"
+    ]
+  },
+  {
+    "dpa": "1539",
+    "labels": [
+      "Net Tier 1 Deduction - Gains on sale recorded upon securitization (e.g. Deductionized future margin income)"
+    ],
+    "rows": 116,
+    "banks": {
+      "27997": {
+        "count": 50,
+        "first": [
+          "2008",
+          "Q1 - 2008"
+        ],
+        "last": [
+          "2025",
+          "Q3 - 2025"
+        ]
+      },
+      "27999": {
+        "count": 35,
+        "first": [
+          "2008",
+          "Q1 - 2008"
+        ],
+        "last": [
+          "2025",
+          "Q4 - 2025"
+        ]
+      },
+      "28002": {
+        "count": 31,
+        "first": [
+          "2008",
+          "Q1 - 2008"
+        ],
+        "last": [
+          "2023",
+          "Q1 - 2023"
+        ]
+      }
+    },
+    "sample_values": [
+      "0.00",
+      "0.00",
+      "0.00"
+    ]
+  },
+  {
+    "dpa": "1540",
+    "labels": [
+      "Net Tier 1 Deduction - Back-to-back inter-institutional placements of new tier 1 Deduction issues"
+    ],
+    "rows": 103,
+    "banks": {
+      "27997": {
+        "count": 33,
+        "first": [
+          "2015",
+          "Q1 - 2015"
+        ],
+        "last": [
+          "2023",
+          "Q1 - 2023"
+        ]
+      },
+      "27999": {
+        "count": 44,
+        "first": [
+          "2015",
+          "Q1 - 2015"
+        ],
+        "last": [
+          "2025",
+          "Q4 - 2025"
+        ]
+      },
+      "28002": {
+        "count": 26,
+        "first": [
+          "2016",
+          "Q3 - 2016"
+        ],
+        "last": [
+          "2025",
+          "Q4 - 2025"
+        ]
+      }
+    },
+    "sample_values": [
+      "0.00",
+      "0.00",
+      "0.00"
+    ]
+  },
+  {
+    "dpa": "1551",
+    "labels": [
+      "Net common equity tier 1 capital (after all deductions)"
+    ],
+    "rows": 9,
+    "banks": {
+      "27997": {
+        "count": 3,
+        "first": [
+          "2026",
+          "Q1 - 2026"
+        ],
+        "last": [
+          "2026",
+          "Q3 - 2026"
+        ]
+      },
+      "27999": {
+        "count": 3,
+        "first": [
+          "2026",
+          "Q1 - 2026"
+        ],
+        "last": [
+          "2026",
+          "Q3 - 2026"
+        ]
+      },
+      "28002": {
+        "count": 3,
+        "first": [
+          "2026",
+          "Q1 - 2026"
+        ],
+        "last": [
+          "2026",
+          "Q3 - 2026"
+        ]
+      }
+    },
+    "sample_values": [
+      "104955584.00",
+      "101312668.00",
+      "100414972.00"
+    ]
+  },
+  {
+    "dpa": "1553",
+    "labels": [
+      "Gross add'l tier 1 - Other qualifying add'l tier 1 instruments",
+      "Gross additional tier 1 - Other qualifying additional tier 1 instruments"
+    ],
+    "rows": 137,
+    "banks": {
+      "27997": {
+        "count": 47,
+        "first": [
+          "2015",
+          "Q1 - 2015"
+        ],
+        "last": [
+          "2026",
+          "Q3 - 2026"
+        ]
+      },
+      "27999": {
+        "count": 47,
+        "first": [
+          "2015",
+          "Q1 - 2015"
+        ],
+        "last": [
+          "2026",
+          "Q3 - 2026"
+        ]
+      },
+      "28002": {
+        "count": 43,
+        "first": [
+          "2016",
+          "Q1 - 2016"
+        ],
+        "last": [
+          "2026",
+          "Q3 - 2026"
+        ]
+      }
+    },
+    "sample_values": [
+      "8663979.00",
+      "8687636.00",
+      "8683621.00"
+    ]
+  },
+  {
+    "dpa": "1554",
+    "labels": [
+      "Gross add'l tier 1 - Tier 1 issued by subs to third parties",
+      "Gross additional tier 1 - Tier 1 capital issued by consolidated subsidiaries to third parties"
+    ],
+    "rows": 145,
+    "banks": {
+      "27997": {
+        "count": 55,
+        "first": [
+          "2013",
+          "Q1 - 2013"
+        ],
+        "last": [
+          "2026",
+          "Q3 - 2026"
+        ]
+      },
+      "27999": {
+        "count": 47,
+        "first": [
+          "2015",
+          "Q1 - 2015"
+        ],
+        "last": [
+          "2026",
+          "Q3 - 2026"
+        ]
+      },
+      "28002": {
+        "count": 43,
+        "first": [
+          "2016",
+          "Q1 - 2016"
+        ],
+        "last": [
+          "2026",
+          "Q3 - 2026"
+        ]
+      }
+    },
+    "sample_values": [
+      "2909.00",
+      "2789.00",
+      "2815.00"
+    ]
+  },
+  {
+    "dpa": "1558",
+    "labels": [
+      "Gross add'l tier 1 capital",
+      "Gross additional tier 1 capital"
+    ],
+    "rows": 165,
+    "banks": {
+      "27997": {
+        "count": 55,
+        "first": [
+          "2013",
+          "Q1 - 2013"
+        ],
+        "last": [
+          "2026",
+          "Q3 - 2026"
+        ]
+      },
+      "27999": {
+        "count": 55,
+        "first": [
+          "2013",
+          "Q1 - 2013"
+        ],
+        "last": [
+          "2026",
+          "Q3 - 2026"
+        ]
+      },
+      "28002": {
+        "count": 55,
+        "first": [
+          "2013",
+          "Q1 - 2013"
+        ],
+        "last": [
+          "2026",
+          "Q3 - 2026"
+        ]
+      }
+    },
+    "sample_values": [
+      "11116862.00",
+      "11140414.00",
+      "11134406.00"
+    ]
+  },
+  {
+    "dpa": "1565",
+    "labels": [
+      "Dedn from add'l tier 1 - Total",
+      "Deduction from additional tier 1 - Total deduction"
+    ],
+    "rows": 148,
+    "banks": {
+      "27997": {
+        "count": 47,
+        "first": [
+          "2015",
+          "Q1 - 2015"
+        ],
+        "last": [
+          "2026",
+          "Q3 - 2026"
+        ]
+      },
+      "27999": {
+        "count": 55,
+        "first": [
+          "2013",
+          "Q1 - 2013"
+        ],
+        "last": [
+          "2026",
+          "Q3 - 2026"
+        ]
+      },
+      "28002": {
+        "count": 46,
+        "first": [
+          "2015",
+          "Q2 - 2015"
+        ],
+        "last": [
+          "2026",
+          "Q3 - 2026"
+        ]
+      }
+    },
+    "sample_values": [
+      "0.00",
+      "0.00",
+      "0.00"
+    ]
+  },
+  {
+    "dpa": "1566",
+    "labels": [
+      "Net add'l tier 1 capital",
+      "Net additional tier 1 capital"
+    ],
+    "rows": 165,
+    "banks": {
+      "27997": {
+        "count": 55,
+        "first": [
+          "2013",
+          "Q1 - 2013"
+        ],
+        "last": [
+          "2026",
+          "Q3 - 2026"
+        ]
+      },
+      "27999": {
+        "count": 55,
+        "first": [
+          "2013",
+          "Q1 - 2013"
+        ],
+        "last": [
+          "2026",
+          "Q3 - 2026"
+        ]
+      },
+      "28002": {
+        "count": 55,
+        "first": [
+          "2013",
+          "Q1 - 2013"
+        ],
+        "last": [
+          "2026",
+          "Q3 - 2026"
+        ]
+      }
+    },
+    "sample_values": [
+      "11116862.00",
+      "11140414.00",
+      "11134406.00"
+    ]
+  },
+  {
+    "dpa": "1579",
+    "labels": [
+      "Tier 1 - Common shares for capital purposes"
+    ],
+    "rows": 60,
+    "banks": {
+      "27997": {
+        "count": 20,
+        "first": [
+          "2008",
+          "Q1 - 2008"
+        ],
+        "last": [
+          "2012",
+          "Q4 - 2012"
+        ]
+      },
+      "27999": {
+        "count": 20,
+        "first": [
+          "2008",
+          "Q1 - 2008"
+        ],
+        "last": [
+          "2012",
+          "Q4 - 2012"
+        ]
+      },
+      "28002": {
+        "count": 20,
+        "first": [
+          "2008",
+          "Q1 - 2008"
+        ],
+        "last": [
+          "2012",
+          "Q4 - 2012"
+        ]
+      }
+    },
+    "sample_values": [
+      "14353640.00",
+      "14291981.00",
+      "14185246.00"
+    ]
+  },
+  {
+    "dpa": "1580",
+    "labels": [
+      "Schedule 3 - Capital Elements, Calculation of Total Capital, Common Equity Tier 1 Capital, Contributed surplus as per M4 balance sheet",
+      "Tier 1 - Contributed surplus"
+    ],
+    "rows": 215,
+    "banks": {
+      "27997": {
+        "count": 71,
+        "first": [
+          "2008",
+          "Q1 - 2008"
+        ],
+        "last": [
+          "2025",
+          "Q4 - 2025"
+        ]
+      },
+      "27999": {
+        "count": 72,
+        "first": [
+          "2008",
+          "Q1 - 2008"
+        ],
+        "last": [
+          "2025",
+          "Q4 - 2025"
+        ]
+      },
+      "28002": {
+        "count": 72,
+        "first": [
+          "2008",
+          "Q1 - 2008"
+        ],
+        "last": [
+          "2025",
+          "Q4 - 2025"
+        ]
+      }
+    },
+    "sample_values": [
+      "331987.00",
+      "318884.00",
+      "293016.00"
+    ]
+  },
+  {
+    "dpa": "1583",
+    "labels": [
+      "Tier 1 - Retained earnings for capital purposes"
+    ],
+    "rows": 225,
+    "banks": {
+      "27997": {
+        "count": 75,
+        "first": [
+          "2008",
+          "Q1 - 2008"
+        ],
+        "last": [
+          "2026",
+          "Q3 - 2026"
+        ]
+      },
+      "27999": {
+        "count": 75,
+        "first": [
+          "2008",
+          "Q1 - 2008"
+        ],
+        "last": [
+          "2026",
+          "Q3 - 2026"
+        ]
+      },
+      "28002": {
+        "count": 75,
+        "first": [
+          "2008",
+          "Q1 - 2008"
+        ],
+        "last": [
+          "2026",
+          "Q3 - 2026"
+        ]
+      }
+    },
+    "sample_values": [
+      "103946712.00",
+      "101714147.00",
+      "100097324.00"
+    ]
+  },
+  {
+    "dpa": "1584",
+    "labels": [
+      "Tier 1 - Accumulated net after-tax foreign currency translation adjustment reported in OCI"
+    ],
+    "rows": 60,
+    "banks": {
+      "27997": {
+        "count": 20,
+        "first": [
+          "2008",
+          "Q1 - 2008"
+        ],
+        "last": [
+          "2012",
+          "Q4 - 2012"
+        ]
+      },
+      "27999": {
+        "count": 20,
+        "first": [
+          "2008",
+          "Q1 - 2008"
+        ],
+        "last": [
+          "2012",
+          "Q4 - 2012"
+        ]
+      },
+      "28002": {
+        "count": 20,
+        "first": [
+          "2008",
+          "Q1 - 2008"
+        ],
+        "last": [
+          "2012",
+          "Q4 - 2012"
+        ]
+      }
+    },
+    "sample_values": [
+      "194692.00",
+      "140057.00",
+      "9154.00"
+    ]
+  },
+  {
+    "dpa": "1585",
+    "labels": [
+      "Tier 1 - Accumulated net after-tax unrealized (loss) on available-for-sale equity securities reported in OCI"
+    ],
+    "rows": 21,
+    "banks": {
+      "27997": {
+        "count": 11,
+        "first": [
+          "2008",
+          "Q1 - 2008"
+        ],
+        "last": [
+          "2010",
+          "Q3 - 2010"
+        ]
+      },
+      "27999": {
+        "count": 2,
+        "first": [
+          "2009",
+          "Q1 - 2009"
+        ],
+        "last": [
+          "2009",
+          "Q2 - 2009"
+        ]
+      },
+      "28002": {
+        "count": 8,
+        "first": [
+          "2008",
+          "Q3 - 2008"
+        ],
+        "last": [
+          "2011",
+          "Q4 - 2011"
+        ]
+      }
+    },
+    "sample_values": [
+      "-19248.00",
+      "-15093.00",
+      "-3991.00"
+    ]
+  },
+  {
+    "dpa": "1586",
+    "labels": [
+      "Common Equity Tier 1 Capital, Contractual Service Margins (CSM)"
+    ],
+    "rows": 21,
+    "banks": {
+      "27997": {
+        "count": 7,
+        "first": [
+          "2025",
+          "Q1 - 2025"
+        ],
+        "last": [
+          "2026",
+          "Q3 - 2026"
+        ]
+      },
+      "27999": {
+        "count": 7,
+        "first": [
+          "2025",
+          "Q1 - 2025"
+        ],
+        "last": [
+          "2026",
+          "Q3 - 2026"
+        ]
+      },
+      "28002": {
+        "count": 7,
+        "first": [
+          "2025",
+          "Q1 - 2025"
+        ],
+        "last": [
+          "2026",
+          "Q3 - 2026"
+        ]
+      }
+    },
+    "sample_values": [
+      "1141283.00",
+      "1185132.00",
+      "1230823.00"
+    ]
+  },
+  {
+    "dpa": "1590",
+    "labels": [
+      "Tier 1 - Non-controlling interests in subsidiaries (excluding innovative tier 1) - Common equity"
+    ],
+    "rows": 194,
+    "banks": {
+      "27997": {
+        "count": 75,
+        "first": [
+          "2008",
+          "Q1 - 2008"
+        ],
+        "last": [
+          "2026",
+          "Q3 - 2026"
+        ]
+      },
+      "27999": {
+        "count": 56,
+        "first": [
+          "2008",
+          "Q1 - 2008"
+        ],
+        "last": [
+          "2026",
+          "Q3 - 2026"
+        ]
+      },
+      "28002": {
+        "count": 63,
+        "first": [
+          "2008",
+          "Q1 - 2008"
+        ],
+        "last": [
+          "2026",
+          "Q3 - 2026"
+        ]
+      }
+    },
+    "sample_values": [
+      "13578.00",
+      "13011.00",
+      "13136.00"
+    ]
+  },
+  {
+    "dpa": "1596",
+    "labels": [
+      "Gross Tier 1 Capital"
+    ],
+    "rows": 60,
+    "banks": {
+      "27997": {
+        "count": 20,
+        "first": [
+          "2008",
+          "Q1 - 2008"
+        ],
+        "last": [
+          "2012",
+          "Q4 - 2012"
+        ]
+      },
+      "27999": {
+        "count": 20,
+        "first": [
+          "2008",
+          "Q1 - 2008"
+        ],
+        "last": [
+          "2012",
+          "Q4 - 2012"
+        ]
+      },
+      "28002": {
+        "count": 20,
+        "first": [
+          "2008",
+          "Q1 - 2008"
+        ],
+        "last": [
+          "2012",
+          "Q4 - 2012"
+        ]
+      }
+    },
+    "sample_values": [
+      "46659573.00",
+      "46014087.00",
+      "44941785.00"
+    ]
+  },
+  {
+    "dpa": "1600",
+    "labels": [
+      "Net Tier 1 Capital"
+    ],
+    "rows": 60,
+    "banks": {
+      "27997": {
+        "count": 20,
+        "first": [
+          "2008",
+          "Q1 - 2008"
+        ],
+        "last": [
+          "2012",
+          "Q4 - 2012"
+        ]
+      },
+      "27999": {
+        "count": 20,
+        "first": [
+          "2008",
+          "Q1 - 2008"
+        ],
+        "last": [
+          "2012",
+          "Q4 - 2012"
+        ]
+      },
+      "28002": {
+        "count": 20,
+        "first": [
+          "2008",
+          "Q1 - 2008"
+        ],
+        "last": [
+          "2012",
+          "Q4 - 2012"
+        ]
+      }
+    },
+    "sample_values": [
+      "39174525.00",
+      "38548148.00",
+      "37501293.00"
+    ]
+  },
+  {
+    "dpa": "1605",
+    "labels": [
+      "Net Tier 1 Deduction - Total deductions from net tier 1 capital"
+    ],
+    "rows": 60,
+    "banks": {
+      "27997": {
+        "count": 20,
+        "first": [
+          "2008",
+          "Q1 - 2008"
+        ],
+        "last": [
+          "2012",
+          "Q4 - 2012"
+        ]
+      },
+      "27999": {
+        "count": 20,
+        "first": [
+          "2008",
+          "Q1 - 2008"
+        ],
+        "last": [
+          "2012",
+          "Q4 - 2012"
+        ]
+      },
+      "28002": {
+        "count": 20,
+        "first": [
+          "2008",
+          "Q1 - 2008"
+        ],
+        "last": [
+          "2012",
+          "Q4 - 2012"
+        ]
+      }
+    },
+    "sample_values": [
+      "2367471.00",
+      "2388558.00",
+      "2350005.00"
+    ]
+  },
+  {
+    "dpa": "1606",
+    "labels": [
+      "Adjusted Net Tier 1 Capital"
+    ],
+    "rows": 225,
+    "banks": {
+      "27997": {
+        "count": 75,
+        "first": [
+          "2008",
+          "Q1 - 2008"
+        ],
+        "last": [
+          "2026",
+          "Q3 - 2026"
+        ]
+      },
+      "27999": {
+        "count": 75,
+        "first": [
+          "2008",
+          "Q1 - 2008"
+        ],
+        "last": [
+          "2026",
+          "Q3 - 2026"
+        ]
+      },
+      "28002": {
+        "count": 75,
+        "first": [
+          "2008",
+          "Q1 - 2008"
+        ],
+        "last": [
+          "2026",
+          "Q3 - 2026"
+        ]
+      }
+    },
+    "sample_values": [
+      "116072446.00",
+      "112453082.00",
+      "111549378.00"
+    ]
+  },
+  {
+    "dpa": "1635",
+    "labels": [
+      "Total Adjusted Net Tier 1 and Adjusted Tier 2 Capital"
+    ],
+    "rows": 60,
+    "banks": {
+      "27997": {
+        "count": 20,
+        "first": [
+          "2008",
+          "Q1 - 2008"
+        ],
+        "last": [
+          "2012",
+          "Q4 - 2012"
+        ]
+      },
+      "27999": {
+        "count": 20,
+        "first": [
+          "2008",
+          "Q1 - 2008"
+        ],
+        "last": [
+          "2012",
+          "Q4 - 2012"
+        ]
+      },
+      "28002": {
+        "count": 20,
+        "first": [
+          "2008",
+          "Q1 - 2008"
+        ],
+        "last": [
+          "2012",
+          "Q4 - 2012"
+        ]
+      }
+    },
+    "sample_values": [
+      "42347073.00",
+      "41697589.00",
+      "40599126.00"
+    ]
+  },
+  {
+    "dpa": "1639",
+    "labels": [
+      "Total Capital"
+    ],
+    "rows": 225,
+    "banks": {
+      "27997": {
+        "count": 75,
+        "first": [
+          "2008",
+          "Q1 - 2008"
+        ],
+        "last": [
+          "2026",
+          "Q3 - 2026"
+        ]
+      },
+      "27999": {
+        "count": 75,
+        "first": [
+          "2008",
+          "Q1 - 2008"
+        ],
+        "last": [
+          "2026",
+          "Q3 - 2026"
+        ]
+      },
+      "28002": {
+        "count": 75,
+        "first": [
+          "2008",
+          "Q1 - 2008"
+        ],
+        "last": [
+          "2026",
+          "Q3 - 2026"
+        ]
+      }
+    },
+    "sample_values": [
+      "129934594.00",
+      "126286100.00",
+      "123732170.00"
+    ]
+  },
+  {
+    "dpa": "1712",
+    "labels": [
+      "Additional Tier 1 Capital - Non-qualifying Tier 1 capital instruments (Federal Credit Union only)",
+      "Gross additional tier 1 - Non-qualifying tier 1 capital instruments (phased out from 2013 to 2022)"
+    ],
+    "rows": 129,
+    "banks": {
+      "27997": {
+        "count": 45,
+        "first": [
+          "2014",
+          "Q3 - 2014"
+        ],
+        "last": [
+          "2025",
+          "Q3 - 2025"
+        ]
+      },
+      "27999": {
+        "count": 49,
+        "first": [
+          "2014",
+          "Q3 - 2014"
+        ],
+        "last": [
+          "2026",
+          "Q3 - 2026"
+        ]
+      },
+      "28002": {
+        "count": 35,
+        "first": [
+          "2014",
+          "Q3 - 2014"
+        ],
+        "last": [
+          "2023",
+          "Q1 - 2023"
+        ]
+      }
+    },
+    "sample_values": [
+      "0.00",
+      "0.00",
+      "0.00"
+    ]
+  },
+  {
+    "dpa": "1958",
+    "labels": [
+      "Tier 1 - Innov. instruments included in tier 1 capital - For future use",
+      "Tier 1 - Innovative instruments included in tier 1 capital - For future use"
+    ],
+    "rows": 55,
+    "banks": {
+      "27997": {
+        "count": 24,
+        "first": [
+          "2015",
+          "Q2 - 2015"
+        ],
+        "last": [
+          "2023",
+          "Q1 - 2023"
+        ]
+      },
+      "27999": {
+        "count": 16,
+        "first": [
+          "2014",
+          "Q3 - 2014"
+        ],
+        "last": [
+          "2026",
+          "Q3 - 2026"
+        ]
+      },
+      "28002": {
+        "count": 15,
+        "first": [
+          "2016",
+          "Q3 - 2016"
+        ],
+        "last": [
+          "2023",
+          "Q1 - 2023"
+        ]
+      }
+    },
+    "sample_values": [
+      "0.00",
+      "0.00",
+      "0.00"
+    ]
+  },
+  {
+    "dpa": "5479",
+    "labels": [
+      "Credit valuation adjustments - Total risk-weighted assets for CVA"
+    ],
+    "rows": 144,
+    "banks": {
+      "27997": {
+        "count": 48,
+        "first": [
+          "2014",
+          "Q1 - 2014"
+        ],
+        "last": [
+          "2025",
+          "Q4 - 2025"
+        ]
+      },
+      "27999": {
+        "count": 48,
+        "first": [
+          "2014",
+          "Q1 - 2014"
+        ],
+        "last": [
+          "2025",
+          "Q4 - 2025"
+        ]
+      },
+      "28002": {
+        "count": 48,
+        "first": [
+          "2014",
+          "Q1 - 2014"
+        ],
+        "last": [
+          "2025",
+          "Q4 - 2025"
+        ]
+      }
+    },
+    "sample_values": [
+      "19910538.00",
+      "19922213.00",
+      "19493300.00"
+    ]
+  },
+  {
+    "dpa": "5550",
+    "labels": [
+      "Exposures to qualifying central counterparties - Total risk-weighted assets for exposures to qualifying CCPs"
+    ],
+    "rows": 156,
+    "banks": {
+      "27997": {
+        "count": 52,
+        "first": [
+          "2013",
+          "Q1 - 2013"
+        ],
+        "last": [
+          "2025",
+          "Q4 - 2025"
+        ]
+      },
+      "27999": {
+        "count": 52,
+        "first": [
+          "2013",
+          "Q1 - 2013"
+        ],
+        "last": [
+          "2025",
+          "Q4 - 2025"
+        ]
+      },
+      "28002": {
+        "count": 52,
+        "first": [
+          "2013",
+          "Q1 - 2013"
+        ],
+        "last": [
+          "2025",
+          "Q4 - 2025"
+        ]
+      }
+    },
+    "sample_values": [
+      "953575.00",
+      "884236.00",
+      "878406.00"
+    ]
+  },
+  {
+    "dpa": "14600",
+    "labels": [
+      "BA, CCP RWA - Exposures deducted from CET1 capital (DPA 5638+5551+5553) - Exposure"
+    ],
+    "rows": 38,
+    "banks": {
+      "27997": {
+        "count": 10,
+        "first": [
+          "2023",
+          "Q2 - 2023"
+        ],
+        "last": [
+          "2025",
+          "Q3 - 2025"
+        ]
+      },
+      "27999": {
+        "count": 14,
+        "first": [
+          "2023",
+          "Q2 - 2023"
+        ],
+        "last": [
+          "2026",
+          "Q3 - 2026"
+        ]
+      },
+      "28002": {
+        "count": 14,
+        "first": [
+          "2023",
+          "Q2 - 2023"
+        ],
+        "last": [
+          "2026",
+          "Q3 - 2026"
+        ]
+      }
+    },
+    "sample_values": [
+      "0.00",
+      "0.00",
+      "0.00"
+    ]
+  },
+  {
+    "dpa": "16462",
+    "labels": [
+      "Tier 1 - Placeholder"
+    ],
+    "rows": 14,
+    "banks": {
+      "27999": {
+        "count": 7,
+        "first": [
+          "2025",
+          "Q1 - 2025"
+        ],
+        "last": [
+          "2026",
+          "Q3 - 2026"
+        ]
+      },
+      "28002": {
+        "count": 7,
+        "first": [
+          "2025",
+          "Q1 - 2025"
+        ],
+        "last": [
+          "2026",
+          "Q3 - 2026"
+        ]
+      }
+    },
+    "sample_values": [
+      "0.00",
+      "0.00",
+      "0.00"
+    ]
+  },
+  {
+    "dpa": "calcBA00002",
+    "labels": [
+      "Tier 1 - Non-cumulative perpetual preferred shares"
+    ],
+    "rows": 60,
+    "banks": {
+      "27997": {
+        "count": 20,
+        "first": [
+          "2008",
+          "Q1 - 2008"
+        ],
+        "last": [
+          "2012",
+          "Q4 - 2012"
+        ]
+      },
+      "27999": {
+        "count": 20,
+        "first": [
+          "2008",
+          "Q1 - 2008"
+        ],
+        "last": [
+          "2012",
+          "Q4 - 2012"
+        ]
+      },
+      "28002": {
+        "count": 20,
+        "first": [
+          "2008",
+          "Q1 - 2008"
+        ],
+        "last": [
+          "2012",
+          "Q4 - 2012"
+        ]
+      }
+    },
+    "sample_values": [
+      "4813610.00",
+      "4809504.00",
+      "4809865.00"
+    ]
+  },
+  {
+    "dpa": "calcBA00003",
+    "labels": [
+      "Tier 1 - Innovative instruments included in tier 1 capital"
+    ],
+    "rows": 60,
+    "banks": {
+      "27997": {
+        "count": 20,
+        "first": [
+          "2008",
+          "Q1 - 2008"
+        ],
+        "last": [
+          "2012",
+          "Q4 - 2012"
+        ]
+      },
+      "27999": {
+        "count": 20,
+        "first": [
+          "2008",
+          "Q1 - 2008"
+        ],
+        "last": [
+          "2012",
+          "Q4 - 2012"
+        ]
+      },
+      "28002": {
+        "count": 20,
+        "first": [
+          "2008",
+          "Q1 - 2008"
+        ],
+        "last": [
+          "2012",
+          "Q4 - 2012"
+        ]
+      }
+    },
+    "sample_values": [
+      "2580307.00",
+      "2599900.00",
+      "2592343.00"
+    ]
+  },
+  {
+    "dpa": "calcBA00004",
+    "labels": [
+      "Tier 1 - Non-controlling interests in subsidiaries"
+    ],
+    "rows": 49,
+    "banks": {
+      "27997": {
+        "count": 20,
+        "first": [
+          "2008",
+          "Q1 - 2008"
+        ],
+        "last": [
+          "2012",
+          "Q4 - 2012"
+        ]
+      },
+      "27999": {
+        "count": 9,
+        "first": [
+          "2008",
+          "Q1 - 2008"
+        ],
+        "last": [
+          "2010",
+          "Q1 - 2010"
+        ]
+      },
+      "28002": {
+        "count": 20,
+        "first": [
+          "2008",
+          "Q1 - 2008"
+        ],
+        "last": [
+          "2012",
+          "Q4 - 2012"
+        ]
+      }
+    },
+    "sample_values": [
+      "33569.00",
+      "33122.00",
+      "31100.00"
+    ]
+  },
+  {
+    "dpa": "calcBA00005",
+    "labels": [
+      "Net Tier 1 Capital - 50/50 and other deductions from tier 1 capital"
+    ],
+    "rows": 60,
+    "banks": {
+      "27997": {
+        "count": 20,
+        "first": [
+          "2008",
+          "Q1 - 2008"
+        ],
+        "last": [
+          "2012",
+          "Q4 - 2012"
+        ]
+      },
+      "27999": {
+        "count": 20,
+        "first": [
+          "2008",
+          "Q1 - 2008"
+        ],
+        "last": [
+          "2012",
+          "Q4 - 2012"
+        ]
+      },
+      "28002": {
+        "count": 20,
+        "first": [
+          "2008",
+          "Q1 - 2008"
+        ],
+        "last": [
+          "2012",
+          "Q4 - 2012"
+        ]
+      }
+    },
+    "sample_values": [
+      "2367471.00",
+      "2388558.00",
+      "2350005.00"
+    ]
+  },
+  {
+    "dpa": "calcBA00010",
+    "labels": [
+      "Additional Tier 1 Capital - Non-qualifying capital instruments subject to phase out from 2013 to 2022"
+    ],
+    "rows": 18,
+    "banks": {
+      "27997": {
+        "count": 6,
+        "first": [
+          "2013",
+          "Q1 - 2013"
+        ],
+        "last": [
+          "2014",
+          "Q2 - 2014"
+        ]
+      },
+      "27999": {
+        "count": 6,
+        "first": [
+          "2013",
+          "Q1 - 2013"
+        ],
+        "last": [
+          "2014",
+          "Q2 - 2014"
+        ]
+      },
+      "28002": {
+        "count": 6,
+        "first": [
+          "2013",
+          "Q1 - 2013"
+        ],
+        "last": [
+          "2014",
+          "Q2 - 2014"
+        ]
+      }
+    },
+    "sample_values": [
+      "5465914.00",
+      "5913082.00",
+      "6652218.00"
+    ]
+  },
+  {
+    "dpa": "calcBA00011",
+    "labels": [
+      "Additional Tier 1 Capital - Non-qualifying capital issued by consolidated subsidiaries to third parties subject to phase out from 2013 to 2022"
+    ],
+    "rows": 6,
+    "banks": {
+      "27999": {
+        "count": 6,
+        "first": [
+          "2013",
+          "Q1 - 2013"
+        ],
+        "last": [
+          "2014",
+          "Q2 - 2014"
+        ]
+      }
+    },
+    "sample_values": [
+      "490245.00",
+      "490245.00",
+      "551525.00"
+    ]
+  },
+  {
+    "dpa": "calcBA00012",
+    "labels": [
+      "Risk Weighted Assets - Credit Risk before Credit Valuation Adjustment (CVA) phase-in",
+      "Risk Weighted Assets - Total Credit Risk"
+    ],
+    "rows": 72,
+    "banks": {
+      "27997": {
+        "count": 24,
+        "first": [
+          "2013",
+          "Q1 - 2013"
+        ],
+        "last": [
+          "2018",
+          "Q4 - 2018"
+        ]
+      },
+      "27999": {
+        "count": 24,
+        "first": [
+          "2013",
+          "Q1 - 2013"
+        ],
+        "last": [
+          "2018",
+          "Q4 - 2018"
+        ]
+      },
+      "28002": {
+        "count": 24,
+        "first": [
+          "2013",
+          "Q1 - 2013"
+        ],
+        "last": [
+          "2018",
+          "Q4 - 2018"
+        ]
+      }
+    },
+    "sample_values": [
+      "403704128.00",
+      "409687936.00",
+      "399204128.00"
+    ]
+  },
+  {
+    "dpa": "calcBA00013",
+    "labels": [
+      "Risk Weighted Assets - Market Risk modeled"
+    ],
+    "rows": 161,
+    "banks": {
+      "27997": {
+        "count": 51,
+        "first": [
+          "2013",
+          "Q1 - 2013"
+        ],
+        "last": [
+          "2025",
+          "Q3 - 2025"
+        ]
+      },
+      "27999": {
+        "count": 55,
+        "first": [
+          "2013",
+          "Q1 - 2013"
+        ],
+        "last": [
+          "2026",
+          "Q3 - 2026"
+        ]
+      },
+      "28002": {
+        "count": 55,
+        "first": [
+          "2013",
+          "Q1 - 2013"
+        ],
+        "last": [
+          "2026",
+          "Q3 - 2026"
+        ]
+      }
+    },
+    "sample_values": [
+      "22416876.00",
+      "19598324.00",
+      "17564238.00"
+    ]
+  },
+  {
+    "dpa": "calcBA00014",
+    "labels": [
+      "Common Equity Tier 1 Capital - Common shares and contributed surplus",
+      "Common Equity Tier 1 Capital - Common shares and surplus (share premium)"
+    ],
+    "rows": 147,
+    "banks": {
+      "27997": {
+        "count": 49,
+        "first": [
+          "2014",
+          "Q3 - 2014"
+        ],
+        "last": [
+          "2026",
+          "Q3 - 2026"
+        ]
+      },
+      "27999": {
+        "count": 49,
+        "first": [
+          "2014",
+          "Q3 - 2014"
+        ],
+        "last": [
+          "2026",
+          "Q3 - 2026"
+        ]
+      },
+      "28002": {
+        "count": 49,
+        "first": [
+          "2014",
+          "Q3 - 2014"
+        ],
+        "last": [
+          "2026",
+          "Q3 - 2026"
+        ]
+      }
+    },
+    "sample_values": [
+      "20989130.00",
+      "20909600.00",
+      "21077616.00"
+    ]
+  },
+  {
+    "dpa": "calcBA00015",
+    "labels": [
+      "Gross Common Equity Tier 1 Capital - Deduct: Total regulatory adjustments to Common Equity Tier 1 Capital"
+    ],
+    "rows": 147,
+    "banks": {
+      "27997": {
+        "count": 49,
+        "first": [
+          "2014",
+          "Q3 - 2014"
+        ],
+        "last": [
+          "2026",
+          "Q3 - 2026"
+        ]
+      },
+      "27999": {
+        "count": 49,
+        "first": [
+          "2014",
+          "Q3 - 2014"
+        ],
+        "last": [
+          "2026",
+          "Q3 - 2026"
+        ]
+      },
+      "28002": {
+        "count": 49,
+        "first": [
+          "2014",
+          "Q3 - 2014"
+        ],
+        "last": [
+          "2026",
+          "Q3 - 2026"
+        ]
+      }
+    },
+    "sample_values": [
+      "28936160.00",
+      "28491672.00",
+      "28401284.00"
+    ]
+  },
+  {
+    "dpa": "calcBA00018",
+    "labels": [
+      "Risk Weighted Assets - Market Risk - Standardized method"
+    ],
+    "rows": 147,
+    "banks": {
+      "27997": {
+        "count": 49,
+        "first": [
+          "2014",
+          "Q3 - 2014"
+        ],
+        "last": [
+          "2026",
+          "Q3 - 2026"
+        ]
+      },
+      "27999": {
+        "count": 49,
+        "first": [
+          "2014",
+          "Q3 - 2014"
+        ],
+        "last": [
+          "2026",
+          "Q3 - 2026"
+        ]
+      },
+      "28002": {
+        "count": 49,
+        "first": [
+          "2014",
+          "Q3 - 2014"
+        ],
+        "last": [
+          "2026",
+          "Q3 - 2026"
+        ]
+      }
+    },
+    "sample_values": [
+      "40044736.00",
+      "37511424.00",
+      "40497664.00"
+    ]
+  },
+  {
+    "dpa": "calcBA00019",
+    "labels": [
+      "Risk-Weighted Assets Before CVA phase-in - Common Equity Tier 1 (CET1) Capital CVA phase-in adjustment"
+    ],
+    "rows": 54,
+    "banks": {
+      "27997": {
+        "count": 18,
+        "first": [
+          "2014",
+          "Q3 - 2014"
+        ],
+        "last": [
+          "2018",
+          "Q4 - 2018"
+        ]
+      },
+      "27999": {
+        "count": 18,
+        "first": [
+          "2014",
+          "Q3 - 2014"
+        ],
+        "last": [
+          "2018",
+          "Q4 - 2018"
+        ]
+      },
+      "28002": {
+        "count": 18,
+        "first": [
+          "2014",
+          "Q3 - 2014"
+        ],
+        "last": [
+          "2018",
+          "Q4 - 2018"
+        ]
+      }
+    },
+    "sample_values": [
+      "3101133.00",
+      "3158286.00",
+      "3153471.00"
+    ]
+  },
+  {
+    "dpa": "calcBA00020",
+    "labels": [
+      "Risk-Weighted Assets Before CVA phase-in - Tier 1 Capital CVA phase-in adjustment"
+    ],
+    "rows": 54,
+    "banks": {
+      "27997": {
+        "count": 18,
+        "first": [
+          "2014",
+          "Q3 - 2014"
+        ],
+        "last": [
+          "2018",
+          "Q4 - 2018"
+        ]
+      },
+      "27999": {
+        "count": 18,
+        "first": [
+          "2014",
+          "Q3 - 2014"
+        ],
+        "last": [
+          "2018",
+          "Q4 - 2018"
+        ]
+      },
+      "28002": {
+        "count": 18,
+        "first": [
+          "2014",
+          "Q3 - 2014"
+        ],
+        "last": [
+          "2018",
+          "Q4 - 2018"
+        ]
+      }
+    },
+    "sample_values": [
+      "2635963.00",
+      "2684543.00",
+      "2680450.00"
+    ]
+  },
+  {
+    "dpa": "calcBA00021",
+    "labels": [
+      "Risk-Weighted Assets Before CVA phase-in - Total Capital CVA phase-in adjustment"
+    ],
+    "rows": 54,
+    "banks": {
+      "27997": {
+        "count": 18,
+        "first": [
+          "2014",
+          "Q3 - 2014"
+        ],
+        "last": [
+          "2018",
+          "Q4 - 2018"
+        ]
+      },
+      "27999": {
+        "count": 18,
+        "first": [
+          "2014",
+          "Q3 - 2014"
+        ],
+        "last": [
+          "2018",
+          "Q4 - 2018"
+        ]
+      },
+      "28002": {
+        "count": 18,
+        "first": [
+          "2014",
+          "Q3 - 2014"
+        ],
+        "last": [
+          "2018",
+          "Q4 - 2018"
+        ]
+      }
+    },
+    "sample_values": [
+      "2170793.00",
+      "2210801.00",
+      "2207429.00"
+    ]
+  },
+  {
+    "dpa": "calcBA00022",
+    "labels": [
+      "Additional Tier 1 Capital - Non-cumulative perpetual preferred shares and surplus (share premium)"
+    ],
+    "rows": 141,
+    "banks": {
+      "27997": {
+        "count": 47,
+        "first": [
+          "2015",
+          "Q1 - 2015"
+        ],
+        "last": [
+          "2026",
+          "Q3 - 2026"
+        ]
+      },
+      "27999": {
+        "count": 47,
+        "first": [
+          "2015",
+          "Q1 - 2015"
+        ],
+        "last": [
+          "2026",
+          "Q3 - 2026"
+        ]
+      },
+      "28002": {
+        "count": 47,
+        "first": [
+          "2015",
+          "Q1 - 2015"
+        ],
+        "last": [
+          "2026",
+          "Q3 - 2026"
+        ]
+      }
+    },
+    "sample_values": [
+      "2449974.00",
+      "2449989.00",
+      "2447970.00"
+    ]
+  }
+]

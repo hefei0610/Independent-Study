@@ -1,0 +1,11 @@
+version: 2
+
+sources:
+  - name: ingestion
+    description: Versioned raw tables populated by scripts/ingest_bcar.py in the main DuckDB schema.
+    schema: main
+    tables:
+      - name: source_snapshots
+      - name: raw_observations
+      - name: snapshot_diffs
+      - name: scope_loads

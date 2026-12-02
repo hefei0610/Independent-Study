@@ -1,0 +1,51 @@
+{
+  "snapshot_id": "59b08d82774e6b72556c4a82131ce22d333d4683f818ae69b28dc2a0d0be2f1f",
+  "content_sha256": "59b08d82774e6b72556c4a82131ce22d333d4683f818ae69b28dc2a0d0be2f1f",
+  "content_hash_method": "sorted_normalized_selected_bank_records_v1",
+  "raw_sha256": "abe28770eef629e0f404cebd1e3a7a3ddc53196b1047255671000a4d7b565112",
+  "source_url": "https://open.canada.ca/data/api/3/action/datastore_search",
+  "acquisition_method": "api",
+  "retrieved_utc": "20261123T050240Z",
+  "source_manifest": {
+    "source": "https://open.canada.ca/data/api/3/action/datastore_search",
+    "resource_id": "fe7617f7-a676-4966-aae3-c4cfbab4b935",
+    "retrieved_utc": "20261123T050240Z",
+    "filters": {
+      "Id": {
+        "27997": "Royal Bank of Canada",
+        "27999": "The Toronto-Dominion Bank",
+        "28002": "National Bank of Canada"
+      }
+    },
+    "records": {
+      "Royal Bank of Canada": 12214,
+      "The Toronto-Dominion Bank": 11512,
+      "National Bank of Canada": 11065
+    },
+    "sha256": "abe28770eef629e0f404cebd1e3a7a3ddc53196b1047255671000a4d7b565112",
+    "bytes": 34620893,
+    "snapshot": "data\\raw\\bcar_api_selected_20261123T050240Z.jsonl"
+  },
+  "raw_path": "C:\\Users\\hefei\\Desktop\\Florence Wang\\Mcgill\\indep study\\data\\raw\\bcar_api_selected_20261123T050240Z.jsonl",
+  "source_row_count": 34791,
+  "selected_bank_row_count": 34791,
+  "selected_observation_count": 309,
+  "scope": {
+    "institution_ids": [
+      "27997",
+      "27999",
+      "28002"
+    ],
+    "dpas": [
+      "1000",
+      "1008",
+      "1009",
+      "1189",
+      "1551",
+      "1606",
+      "1639",
+      "1202"
+    ],
+    "scope_id": "major_capital_v2"
+  }
+}
